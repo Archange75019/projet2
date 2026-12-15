@@ -1,0 +1,11 @@
+« Votre modèle est-il robuste ? »
+
+« Au changement de versions, la régression logistique n'a pas bougé sur le coût. Cela montre sa stabilité technique, pas sa robustesse sur de nouveaux employés. Pour celle-ci, il faudrait la valider sur des données plus récentes. »
+
+La logistique est-elle vraiment meilleure que la forêt ? »
+
+« Sur le test, oui : un coût de 88 contre 127. En validation croisée, l'écart est beaucoup plus faible : 0,64 contre 0,62 d'average precision, avec un écart-type d'environ 0,07. Je ne parlerais donc pas d'une supériorité démontrée. Je la retiens parce qu'elle fait au moins aussi bien et qu'elle est plus simple à expliquer. »
+
+« Comment garantissez-vous la reproductibilité ? »
+
+« Les versions exactes sont figées dans uv.lock. Avec cet environnement, les sorties chiffrées des notebooks sont reproduites à l'identique. »
